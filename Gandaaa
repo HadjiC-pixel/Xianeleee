@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Script-Kyle/Second/refs/heads/main/Akimbo-Killing-Script"))()
